@@ -1,0 +1,8 @@
+{
+  "name": "zapny-govee-christmas-tree-card",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Zapny Govee Christmas Tree Card for Home Assistant",
+  "license": "MIT",
+  "scripts": { "test": "node --test test/load.test.js" }
+}
