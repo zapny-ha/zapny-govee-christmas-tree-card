@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hacs.xyz"><img src="https://img.shields.io/badge/HACS-Custom-orange.svg" alt="HACS Custom"></a>
+  <a href="https://www.home-assistant.io/integrations/marketplace/"><img src="https://img.shields.io/badge/Marketplace-Custom-orange.svg" alt="Marketplace: custom repository"></a>
   <img src="https://img.shields.io/github/v/release/zapny-ha/zapny-govee-christmas-tree-card" alt="Release">
 </p>
 
@@ -27,12 +27,14 @@
 > [!WARNING]
 > Early version. The card needs the **govee2mqtt** integration. The preview is an estimate; the real colours and motion come from Govee.
 
-## Install via HACS
+## Install from the Marketplace
 
-1. HACS → ⋮ → **Custom repositories** → add `https://github.com/zapny-ha/zapny-govee-christmas-tree-card` → type **Dashboard**.
+1. Go to **Settings → Marketplace**, select **Add from link** and enter `https://github.com/zapny-ha/zapny-govee-christmas-tree-card`.
 2. Install **Zapny Govee Christmas Tree Card** and hard-refresh the browser (Ctrl+F5).
-3. HACS adds the resource automatically. If not, go to **Settings → Dashboards → ⋮ → Resources** and add `/hacsfiles/zapny-govee-christmas-tree-card/govee-tree-card.js` as a **JavaScript module**.
+3. The Marketplace adds the resource automatically. If not, go to **Settings → Dashboards → ⋮ → Resources** and add `/local/community/zapny-govee-christmas-tree-card/govee-tree-card.js` as a **JavaScript module**.
 4. Edit a dashboard → **Add card** → **Zapny Govee Christmas Tree Card**, or use `type: custom:zapny-govee-christmas-tree-card`.
+
+On Home Assistant 2026.10 or older, add the same link in HACS under **Custom repositories**, type **Dashboard**.
 
 Manual install: copy `govee-tree-card.js` to `/config/www/` and add `/local/govee-tree-card.js` as a JavaScript module.
 
@@ -46,7 +48,7 @@ The card type changed from `custom:govee-tree-card` to `custom:zapny-govee-chris
 
 - **Nothing breaks.** Existing dashboards that use `type: custom:govee-tree-card` keep working. The old type is kept as an alias and logs a deprecation warning in the browser console. It is not listed in the card picker.
 - **To migrate**, change the type in each dashboard (raw configuration editor): `type: custom:govee-tree-card` → `type: custom:zapny-govee-christmas-tree-card`. All other options are unchanged, and favourites stored in the browser or in your `input_text` helper are kept.
-- **Repository moved.** In HACS remove the old custom repository (`stanogustafik/govee-christmas-tree---lovelace-custom-card`) and add `https://github.com/zapny-ha/zapny-govee-christmas-tree-card`. The file name `govee-tree-card.js` is unchanged.
+- **Repository moved.** In the Marketplace, remove the old custom repository (`stanogustafik/govee-christmas-tree---lovelace-custom-card`) and add `https://github.com/zapny-ha/zapny-govee-christmas-tree-card`. The file name `govee-tree-card.js` is unchanged.
 
 ## Configuration
 
