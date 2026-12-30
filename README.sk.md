@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/logo.png" width="128" alt="Zapny">
+  <img src="docs/logo.png" width="128" alt="Zapny Govee Christmas Tree Card">
 </p>
 
 <h1 align="center">Zapny Govee Christmas Tree Card</h1>
@@ -14,7 +14,10 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/dark-desktop.png" width="720" alt="Zapny Govee Christmas Tree Card">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/sk/light-desktop.png">
+    <img src="docs/screenshots/sk/dark-desktop.png" width="720" alt="Zapny Govee Christmas Tree Card">
+  </picture>
 </p>
 
 ---

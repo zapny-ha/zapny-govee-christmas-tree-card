@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Transparent product logo in the README and English screenshots; the Slovak README has its own screenshots. No change to the card itself.
+
 ## 2.0.0
 
 - Card type renamed to `custom:zapny-govee-christmas-tree-card`. The old `custom:govee-tree-card` keeps working as a deprecated alias. The file name `govee-tree-card.js` is unchanged.
