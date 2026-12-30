@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hacs.xyz"><img src="https://img.shields.io/badge/HACS-Custom-orange.svg" alt="HACS Custom"></a>
+  <a href="https://www.home-assistant.io/integrations/marketplace/"><img src="https://img.shields.io/badge/Marketplace-Custom-orange.svg" alt="Marketplace: custom repository"></a>
   <img src="https://img.shields.io/github/v/release/zapny-ha/zapny-govee-christmas-tree-card" alt="Release">
 </p>
 
@@ -27,12 +27,14 @@
 > [!WARNING]
 > Skorá verzia. Karta vyžaduje integráciu **govee2mqtt**. Náhľad je len odhad, skutočné farby a pohyb určuje Govee.
 
-## Inštalácia cez HACS
+## Inštalácia cez Marketplace
 
-1. HACS → ⋮ → **Vlastné repozitáre** → vlož `https://github.com/zapny-ha/zapny-govee-christmas-tree-card` → typ **Dashboard**.
+1. Otvor **Nastavenia → Marketplace**, vyber **Pridať z odkazu** a vlož `https://github.com/zapny-ha/zapny-govee-christmas-tree-card`.
 2. Nainštaluj **Zapny Govee Christmas Tree Card** a obnov prehliadač (Ctrl+F5).
-3. HACS pridá zdroj sám. Ak nie, v **Nastavenia → Dashboardy → ⋮ → Zdroje** pridaj `/hacsfiles/zapny-govee-christmas-tree-card/govee-tree-card.js` ako **JavaScript modul**.
+3. Marketplace pridá zdroj sám. Ak nie, v **Nastavenia → Dashboardy → ⋮ → Zdroje** pridaj `/local/community/zapny-govee-christmas-tree-card/govee-tree-card.js` ako **JavaScript modul**.
 4. Uprav dashboard → **Pridať kartu** → **Zapny Govee Christmas Tree Card**, alebo použi `type: custom:zapny-govee-christmas-tree-card`.
+
+V Home Assistante 2026.10 a staršom pridaj ten istý odkaz v HACS cez **Vlastné repozitáre**, typ **Dashboard**.
 
 Ručná inštalácia: skopíruj `govee-tree-card.js` do `/config/www/` a pridaj `/local/govee-tree-card.js` ako JavaScript modul.
 
@@ -44,7 +46,7 @@ Typ karty sa zmenil z `custom:govee-tree-card` na `custom:zapny-govee-christmas-
 
 - **Nič sa nerozbije.** Existujúce dashboardy s `type: custom:govee-tree-card` fungujú ďalej. Starý typ ostáva ako alias a v konzole prehliadača vypíše upozornenie. V zozname kariet sa nezobrazuje.
 - **Migrácia:** v každom dashboarde (surový editor konfigurácie) zmeň `type: custom:govee-tree-card` na `type: custom:zapny-govee-christmas-tree-card`. Ostatné voľby ostávajú rovnaké a obľúbené uložené v prehliadači alebo v helperi `input_text` sa zachovajú.
-- **Repozitár sa presunul.** V HACS odstráň starý vlastný repozitár (`stanogustafik/govee-christmas-tree---lovelace-custom-card`) a pridaj `https://github.com/zapny-ha/zapny-govee-christmas-tree-card`. Názov súboru `govee-tree-card.js` sa nezmenil.
+- **Repozitár sa presunul.** V Marketplace odstráň starý vlastný repozitár (`stanogustafik/govee-christmas-tree---lovelace-custom-card`) a pridaj `https://github.com/zapny-ha/zapny-govee-christmas-tree-card`. Názov súboru `govee-tree-card.js` sa nezmenil.
 
 ## Konfigurácia
 
